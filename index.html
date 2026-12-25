@@ -4,30 +4,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Electrical Power Calculator</title>
+    <title>VoltX | Electrical Power Calculator</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>Electrical Power Calculator</h1>
-    <p>Calculate electrical power easily</p>
+    <header class="header">
+        <div class="logo">⚡ VoltX</div>
+        <div class="tagline">ELECTRICAL ENGINEERING TOOLKIT</div>
+    </header>
 
-    <div class="calculator">
+    <main>
+        <section class="hero">
+            <p class="eyebrow">POWER CALCULATION SYSTEM</p>
+            <h1>Electrical Power<br><span>Calculator</span></h1>
+            <p class="description">
+                Calculate electrical power with speed and accuracy.
+            </p>
+        </section>
 
-        <label>Voltage (V)</label>
-        <input type="number" id="voltage" placeholder="Enter voltage">
+        <div class="calculator">
+            <h2>⚡ Power Calculator</h2>
+            <p class="card-description">Enter your electrical parameters below.</p>
 
-        <label>Current (A)</label>
-        <input type="number" id="current" placeholder="Enter current">
+            <label for="voltage">Voltage (V)</label>
+            <input type="number" id="voltage" placeholder="Enter voltage">
 
-        <label>Power Factor</label>
-        <input type="number" id="pf" placeholder="Enter power factor" min="0" max="1" step="any">
+            <label for="current">Current (A)</label>
+            <input type="number" id="current" placeholder="Enter current">
 
-        <button onclick="calculatePower()">Calculate Power</button>
+            <label for="pf">Power Factor</label>
+            <input type="number" id="pf" placeholder="Enter power factor"
+                   min="0" max="1" step="any">
 
-        <h3 id="result">Your result will appear here</h3>
+            <button onclick="calculatePower()">Calculate Power →</button>
 
-    </div>
+            <div class="result-panel">
+                <p>CALCULATED POWER</p>
+                <h3 id="result">Your result will appear here</h3>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        Built for Electrical Engineering | VoltX © 2026
+    </footer>
 
     <script src="script.js"></script>
 </body>
